@@ -22,7 +22,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.inventoryapp.ui.theme.InventoryAppTheme
 import java.util.UUID
-
+gi
 // --- DATA MODEL ---
 data class InventoryItem(
     val id: String = UUID.randomUUID().toString(),
